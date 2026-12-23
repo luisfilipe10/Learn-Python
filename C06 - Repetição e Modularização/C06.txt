@@ -1,0 +1,84 @@
+
+EXPLICACAO: LOOP FOR vs LOOP WHILE
+
+==================================
+
+
+
+Na programacao, loops (lacos de repeticao) servem para executar o mesmo bloco 
+
+de codigo varias vezes. A diferenca principal entre o "for" e o "while" e 
+
+saber QUANDO a repeticao vai acabar.
+
+
+
+----------------------------------------------------------------------
+
+1. LOOP FOR (Para)
+
+----------------------------------------------------------------------
+
+Use quando voce SABE exatamente quantas vezes o codigo precisa se repetir 
+
+ou quando quer percorrer uma lista de itens.
+
+
+
+Exemplo em Python:
+
+    # Repete exatamente 3 vezes
+
+    for i in range(3):
+
+        print("Ola!")
+
+
+
+Analogia: "De 5 voltas na quadra."
+
+
+
+----------------------------------------------------------------------
+
+2. LOOP WHILE (Enquanto)
+
+----------------------------------------------------------------------
+
+Use quando voce NAO SABE quantas vezes vai repetir, mas tem uma CONDICAO 
+
+que precisa ser verdadeira para continuar.
+
+
+
+Exemplo em Python:
+
+    # Repete ate a senha estar correta
+
+    senha = ""
+
+    while senha != "1234":
+
+        senha = input("Digite a senha: ")
+
+
+
+Analogia: "Corra ENQUANTO nao estiver cansado."
+
+
+
+CUIDADO: No "while", se a condicao nunca se tornar falsa, voce cria um 
+
+"loop infinito" e o programa trava.
+
+
+
+----------------------------------------------------------------------
+
+RESUMO RAPIDO
+
+----------------------------------------------------------------------
+
+- FOR   : Foco na QUANTIDADE ou em percorrer uma colecao (listas, textos).
+
+- WHILE : Foco em uma CONDICAO (verdadeiro/falso).
