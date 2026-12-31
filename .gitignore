@@ -1,1 +1,47 @@
-.
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes e ferramentas locais
+.venv/
+venv/
+env/
+ENV/
+.python-version.local
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Segredos e credenciais locais
+.env
+.env.*
+!.env.example
+!.env.sample
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Configuração pessoal de editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Builds e artefatos temporários
+build/
+dist/
+*.egg-info/
+.coverage
+htmlcov/
+
+# PDFs de materiais de terceiros: mantenha cópias locais, não publique no repositório
+*.pdf
